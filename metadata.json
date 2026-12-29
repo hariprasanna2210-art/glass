@@ -1,0 +1,6 @@
+{
+  "name": "KL Groups of Industries",
+  "description": "Complete architectural and industrial destination for glass manufacturing, glass trading, supply, and customized glass solutions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
